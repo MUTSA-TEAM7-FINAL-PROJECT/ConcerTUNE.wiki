@@ -1,4 +1,3 @@
-## 🛠️ 기본 보안 업데이트 후 Pull 했을시 개인 로컬 세팅해야 할 것들
 
 ### 1. 🔑 환경 변수 설정 (IntelliJ Configuration 활용)
 
